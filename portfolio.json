@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-27 17:37",
+  "last_updated": "2026-11-30 17:47",
   "initial_capital": 1000000,
-  "cash": 759697,
-  "total_value": 950068,
+  "cash": 569823,
+  "total_value": 951170,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 95410,
-      "unrealized_pnl": -3628,
-      "unrealized_pnl_pct": -3.66
+      "value": 96512,
+      "unrealized_pnl": -2526,
+      "unrealized_pnl_pct": -2.55
     }
   ],
   "plan_for_5_22": {
@@ -9439,6 +9439,58 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 21.33（現價 21.55 的 99%）｜KD金叉(K66.2/D54.9)，RSI=58.3健康，MACD多頭，MA20上揚(20.52→20.7)"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:47",
+      "action": "ORDER_CANCEL",
+      "code": "2501",
+      "name": "國建",
+      "price": 21.33,
+      "shares": 4452,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-11-27，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:47",
+      "action": "ORDER_PLACE",
+      "code": "2501",
+      "name": "國建",
+      "price": 21.04,
+      "shares": 4513,
+      "amount": 94954,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 21.04（現價 21.25 的 99%）｜KD金叉(K68.1/D59.3)，RSI=54.8健康，MACD多頭，MA20上揚(20.5→20.75)"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:47",
+      "action": "ORDER_PLACE",
+      "code": "6807",
+      "name": "峰源-KY",
+      "price": 33.96,
+      "shares": 2796,
+      "amount": 94952,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 33.96（現價 34.30 的 99%）｜KD金叉(K52.6/D44.5)，RSI=54.3健康，MACD多頭，MA20上揚(33.4→33.48)"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "17:47",
+      "action": "ORDER_PLACE",
+      "code": "5522",
+      "name": "遠雄",
+      "price": 63.16,
+      "shares": 1503,
+      "amount": 94929,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 63.16（現價 63.80 的 99%）｜KD金叉(K77.4/D76.8)，RSI=61.2健康，MACD多頭，MA20上揚(60.19→60.31)"
     }
   ],
   "pending_orders": [
@@ -9446,12 +9498,34 @@
       "code": "2501",
       "name": "國建",
       "ticker": "2501.TW",
-      "limit_price": 21.33,
-      "shares": 4452,
-      "placed_date": "2026-11-27",
-      "placed_time": "17:37",
-      "placed_ts": 1795772245,
-      "reserved_cash": 94961
+      "limit_price": 21.04,
+      "shares": 4513,
+      "placed_date": "2026-11-30",
+      "placed_time": "17:47",
+      "placed_ts": 1796032032,
+      "reserved_cash": 94954
+    },
+    {
+      "code": "6807",
+      "name": "峰源-KY",
+      "ticker": "6807.TW",
+      "limit_price": 33.96,
+      "shares": 2796,
+      "placed_date": "2026-11-30",
+      "placed_time": "17:47",
+      "placed_ts": 1796032032,
+      "reserved_cash": 94952
+    },
+    {
+      "code": "5522",
+      "name": "遠雄",
+      "ticker": "5522.TW",
+      "limit_price": 63.16,
+      "shares": 1503,
+      "placed_date": "2026-11-30",
+      "placed_time": "17:47",
+      "placed_ts": 1796032032,
+      "reserved_cash": 94929
     }
   ],
   "sl_cooldown": {
