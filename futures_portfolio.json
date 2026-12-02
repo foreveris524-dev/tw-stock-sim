@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 15:09",
+  "last_updated": "2026-12-03 06:36",
   "instrument": "小台指期貨 (MTX)",
   "point_value": 50,
   "initial_margin": 200000,
@@ -20970,14 +20970,46 @@
       "entry_price": 41170,
       "pnl": 0,
       "reason": "掛限價單 LONG @ 41170（現價41252）｜KD金叉(K74.5/D60.8)，RSI=48.7健康，MACD多頭"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "06:36",
+      "session": "night",
+      "action": "ORDER_CANCEL",
+      "direction": "LONG",
+      "current_price": 41540,
+      "rsi": 49.6,
+      "k": 71.5,
+      "d": 54.0,
+      "macd_hist": 346.053,
+      "contracts": 1,
+      "entry_price": 41170,
+      "pnl": 0,
+      "reason": "限價單逾時取消（927分未成交）"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "06:36",
+      "session": "night",
+      "current_price": 41540,
+      "rsi": 49.6,
+      "k": 71.5,
+      "d": 54.0,
+      "macd_hist": 346.053,
+      "action": "ORDER_PLACE",
+      "direction": "LONG",
+      "contracts": 1,
+      "entry_price": 41457,
+      "pnl": 0,
+      "reason": "掛限價單 LONG @ 41457（現價41540）｜KD金叉(K71.5/D54.0)，RSI=49.6健康，MACD多頭"
     }
   ],
   "pending_orders": [
     {
       "direction": "LONG",
-      "limit_price": 41170,
-      "placed_ts": 1796195379,
-      "placed_time": "15:09"
+      "limit_price": 41457,
+      "placed_ts": 1796251009,
+      "placed_time": "06:36"
     }
   ]
 }
