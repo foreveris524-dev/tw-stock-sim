@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 09:57",
+  "last_updated": "2026-12-04 21:41",
   "initial_capital": 1000000,
   "cash": 664794,
-  "total_value": 950729,
+  "total_value": 949009,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,39 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 96071,
-      "unrealized_pnl": -2967,
-      "unrealized_pnl_pct": -3.0
+      "value": 95630,
+      "unrealized_pnl": -3408,
+      "unrealized_pnl_pct": -3.44
+    },
+    {
+      "code": "6807",
+      "name": "峰源-KY",
+      "ticker": "6807.TW",
+      "shares": 2871,
+      "entry_price": 33.07,
+      "entry_date": "2026-12-04",
+      "entry_time": "21:41",
+      "cost": 94944,
+      "take_profit": 34.72,
+      "stop_loss": 32.08,
+      "value": 94025,
+      "unrealized_pnl": -919,
+      "unrealized_pnl_pct": -0.97
+    },
+    {
+      "code": "8112",
+      "name": "至上",
+      "ticker": "8112.TW",
+      "shares": 1200,
+      "entry_price": 79.1,
+      "entry_date": "2026-12-04",
+      "entry_time": "21:41",
+      "cost": 94920,
+      "take_profit": 83.05,
+      "stop_loss": 76.73,
+      "value": 94560,
+      "unrealized_pnl": -360,
+      "unrealized_pnl_pct": -0.38
     }
   ],
   "plan_for_5_22": {
@@ -9712,32 +9742,35 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 79.10（現價 79.90 的 99%）｜KD金叉(K78.4/D76.1)，RSI=51.1健康，MACD多頭，MA20上揚(77.62→78.24)"
-    }
-  ],
-  "pending_orders": [
-    {
-      "code": "6807",
-      "name": "峰源-KY",
-      "ticker": "6807.TW",
-      "limit_price": 33.07,
-      "shares": 2871,
-      "placed_date": "2026-12-04",
-      "placed_time": "09:57",
-      "placed_ts": 1796349422,
-      "reserved_cash": 94944
     },
     {
+      "date": "2026-12-04",
+      "time": "21:41",
+      "action": "BUY",
+      "code": "6807",
+      "name": "峰源-KY",
+      "price": 33.07,
+      "shares": 2871,
+      "amount": 94944,
+      "pnl": 0,
+      "session": "day",
+      "reason": "限價單成交（限價=33.07，5分K低點觸及）"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "21:41",
+      "action": "BUY",
       "code": "8112",
       "name": "至上",
-      "ticker": "8112.TW",
-      "limit_price": 79.1,
+      "price": 79.1,
       "shares": 1200,
-      "placed_date": "2026-12-04",
-      "placed_time": "09:57",
-      "placed_ts": 1796349422,
-      "reserved_cash": 94920
+      "amount": 94920,
+      "pnl": 0,
+      "session": "day",
+      "reason": "限價單成交（限價=79.10，5分K低點觸及）"
     }
   ],
+  "pending_orders": [],
   "sl_cooldown": {
     "8463": {
       "sl_dates": [
