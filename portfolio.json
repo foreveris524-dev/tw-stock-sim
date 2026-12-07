@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 21:41",
+  "last_updated": "2026-12-07 17:44",
   "initial_capital": 1000000,
-  "cash": 664794,
-  "total_value": 949009,
+  "cash": 474872,
+  "total_value": 946303,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 95630,
-      "unrealized_pnl": -3408,
-      "unrealized_pnl_pct": -3.44
+      "value": 93314,
+      "unrealized_pnl": -5724,
+      "unrealized_pnl_pct": -5.78
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 94025,
-      "unrealized_pnl": -919,
-      "unrealized_pnl_pct": -0.97
+      "value": 96035,
+      "unrealized_pnl": 1091,
+      "unrealized_pnl_pct": 1.15
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 94560,
-      "unrealized_pnl": -360,
-      "unrealized_pnl_pct": -0.38
+      "value": 92160,
+      "unrealized_pnl": -2760,
+      "unrealized_pnl_pct": -2.91
     }
   ],
   "plan_for_5_22": {
@@ -9768,9 +9768,58 @@
       "pnl": 0,
       "session": "day",
       "reason": "限價單成交（限價=79.10，5分K低點觸及）"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:44",
+      "action": "ORDER_PLACE",
+      "code": "3209",
+      "name": "全科",
+      "price": 43.36,
+      "shares": 2190,
+      "amount": 94958,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 43.36（現價 43.80 的 99%）｜KD金叉(K62.2/D56.7)，RSI=48.2健康，MACD多頭，MA20上揚(44.12→44.69)"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:44",
+      "action": "ORDER_PLACE",
+      "code": "2501",
+      "name": "國建",
+      "price": 21.24,
+      "shares": 4471,
+      "amount": 94964,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 21.24（現價 21.45 的 99%）｜KD金叉(K77.7/D75.3)，RSI=55.2健康，MACD多頭，MA20上揚(20.75→21.01)"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "code": "3209",
+      "name": "全科",
+      "ticker": "3209.TW",
+      "limit_price": 43.36,
+      "shares": 2190,
+      "placed_date": "2026-12-07",
+      "placed_time": "17:44",
+      "placed_ts": 1796636682,
+      "reserved_cash": 94958
+    },
+    {
+      "code": "2501",
+      "name": "國建",
+      "ticker": "2501.TW",
+      "limit_price": 21.24,
+      "shares": 4471,
+      "placed_date": "2026-12-07",
+      "placed_time": "17:44",
+      "placed_ts": 1796636682,
+      "reserved_cash": 94964
+    }
+  ],
   "sl_cooldown": {
     "8463": {
       "sl_dates": [
