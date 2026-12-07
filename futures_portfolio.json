@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 06:45",
+  "last_updated": "2026-12-07 17:41",
   "instrument": "小台指期貨 (MTX)",
   "point_value": 50,
   "initial_margin": 200000,
@@ -21171,6 +21171,21 @@
       "k": 80.2,
       "d": 67.3,
       "macd_hist": 524.117,
+      "action": "OBSERVE",
+      "direction": "NONE",
+      "contracts": 0,
+      "pnl": 0,
+      "reason": "條件未觸發，觀望"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:41",
+      "session": "night",
+      "current_price": 38886,
+      "rsi": 41.5,
+      "k": 63.9,
+      "d": 68.4,
+      "macd_hist": 342.836,
       "action": "OBSERVE",
       "direction": "NONE",
       "contracts": 0,
