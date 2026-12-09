@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08 19:49",
+  "last_updated": "2026-12-09 20:39",
   "initial_capital": 1000000,
-  "cash": 474878,
-  "total_value": 945763,
+  "cash": 569863,
+  "total_value": 945293,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 94306,
-      "unrealized_pnl": -4732,
-      "unrealized_pnl_pct": -4.78
+      "value": 94196,
+      "unrealized_pnl": -4842,
+      "unrealized_pnl_pct": -4.89
     },
     {
       "code": "6807",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 91920,
-      "unrealized_pnl": -3000,
-      "unrealized_pnl_pct": -3.16
+      "value": 91560,
+      "unrealized_pnl": -3360,
+      "unrealized_pnl_pct": -3.54
     }
   ],
   "plan_for_5_22": {
@@ -9846,6 +9846,45 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 44.35（現價 44.80 的 99%）｜KD金叉(K60.9/D58.1)，RSI=51.2健康，MACD多頭，MA20上揚(44.2→44.59)"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:39",
+      "action": "ORDER_CANCEL",
+      "code": "6177",
+      "name": "達麗",
+      "price": 42.47,
+      "shares": 2236,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-08，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:39",
+      "action": "ORDER_CANCEL",
+      "code": "3209",
+      "name": "全科",
+      "price": 44.35,
+      "shares": 2141,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-08，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:39",
+      "action": "ORDER_PLACE",
+      "code": "6177",
+      "name": "達麗",
+      "price": 42.57,
+      "shares": 2230,
+      "amount": 94931,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 42.57（現價 43.00 的 99%）｜KD金叉(K69.7/D67.1)，RSI=48.9健康，MACD多頭，MA20上揚(42.66→42.73)"
     }
   ],
   "pending_orders": [
@@ -9853,23 +9892,12 @@
       "code": "6177",
       "name": "達麗",
       "ticker": "6177.TW",
-      "limit_price": 42.47,
-      "shares": 2236,
-      "placed_date": "2026-12-08",
-      "placed_time": "19:49",
-      "placed_ts": 1796730541,
-      "reserved_cash": 94963
-    },
-    {
-      "code": "3209",
-      "name": "全科",
-      "ticker": "3209.TW",
-      "limit_price": 44.35,
-      "shares": 2141,
-      "placed_date": "2026-12-08",
-      "placed_time": "19:49",
-      "placed_ts": 1796730541,
-      "reserved_cash": 94953
+      "limit_price": 42.57,
+      "shares": 2230,
+      "placed_date": "2026-12-09",
+      "placed_time": "20:39",
+      "placed_ts": 1796819979,
+      "reserved_cash": 94931
     }
   ],
   "sl_cooldown": {
