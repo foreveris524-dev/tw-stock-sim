@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09 20:39",
+  "last_updated": "2026-12-10 23:19",
   "initial_capital": 1000000,
-  "cash": 569863,
-  "total_value": 945293,
+  "cash": 474906,
+  "total_value": 950762,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 94196,
-      "unrealized_pnl": -4842,
-      "unrealized_pnl_pct": -4.89
+      "value": 95189,
+      "unrealized_pnl": -3849,
+      "unrealized_pnl_pct": -3.89
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 94743,
-      "unrealized_pnl": -201,
-      "unrealized_pnl_pct": -0.21
+      "value": 98619,
+      "unrealized_pnl": 3675,
+      "unrealized_pnl_pct": 3.87
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 91560,
-      "unrealized_pnl": -3360,
-      "unrealized_pnl_pct": -3.54
+      "value": 92160,
+      "unrealized_pnl": -2760,
+      "unrealized_pnl_pct": -2.91
     }
   ],
   "plan_for_5_22": {
@@ -9885,6 +9885,45 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 42.57（現價 43.00 的 99%）｜KD金叉(K69.7/D67.1)，RSI=48.9健康，MACD多頭，MA20上揚(42.66→42.73)"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:19",
+      "action": "ORDER_CANCEL",
+      "code": "6177",
+      "name": "達麗",
+      "price": 42.57,
+      "shares": 2230,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-09，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:19",
+      "action": "ORDER_PLACE",
+      "code": "6177",
+      "name": "達麗",
+      "price": 43.51,
+      "shares": 2182,
+      "amount": 94939,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 43.51（現價 43.95 的 99%）｜KD金叉(K77.6/D70.6)，RSI=55.0健康，MACD多頭，MA20上揚(42.65→42.75)"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:19",
+      "action": "ORDER_PLACE",
+      "code": "3209",
+      "name": "全科",
+      "price": 46.43,
+      "shares": 2045,
+      "amount": 94949,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 46.43（現價 46.90 的 99%）｜KD金叉(K69.5/D61.6)，RSI=56.8健康，MACD多頭，MA20上揚(44.37→44.39)"
     }
   ],
   "pending_orders": [
@@ -9892,12 +9931,23 @@
       "code": "6177",
       "name": "達麗",
       "ticker": "6177.TW",
-      "limit_price": 42.57,
-      "shares": 2230,
-      "placed_date": "2026-12-09",
-      "placed_time": "20:39",
-      "placed_ts": 1796819979,
-      "reserved_cash": 94931
+      "limit_price": 43.51,
+      "shares": 2182,
+      "placed_date": "2026-12-10",
+      "placed_time": "23:19",
+      "placed_ts": 1796915945,
+      "reserved_cash": 94939
+    },
+    {
+      "code": "3209",
+      "name": "全科",
+      "ticker": "3209.TW",
+      "limit_price": 46.43,
+      "shares": 2045,
+      "placed_date": "2026-12-10",
+      "placed_time": "23:19",
+      "placed_ts": 1796915945,
+      "reserved_cash": 94949
     }
   ],
   "sl_cooldown": {
