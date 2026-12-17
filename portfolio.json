@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16 20:18",
+  "last_updated": "2026-12-17 15:09",
   "initial_capital": 1000000,
   "cash": 664794,
-  "total_value": 943305,
+  "total_value": 945921,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 91328,
-      "unrealized_pnl": -7710,
-      "unrealized_pnl_pct": -7.78
+      "value": 91880,
+      "unrealized_pnl": -7158,
+      "unrealized_pnl_pct": -7.23
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 97183,
-      "unrealized_pnl": 2239,
-      "unrealized_pnl_pct": 2.36
+      "value": 97327,
+      "unrealized_pnl": 2383,
+      "unrealized_pnl_pct": 2.51
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 90000,
-      "unrealized_pnl": -4920,
-      "unrealized_pnl_pct": -5.18
+      "value": 91920,
+      "unrealized_pnl": -3000,
+      "unrealized_pnl_pct": -3.16
     }
   ],
   "plan_for_5_22": {
