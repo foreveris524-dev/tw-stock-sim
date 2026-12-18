@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17 15:09",
+  "last_updated": "2026-12-18 14:28",
   "initial_capital": 1000000,
-  "cash": 664794,
-  "total_value": 945921,
+  "cash": 190062,
+  "total_value": 947432,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 91880,
-      "unrealized_pnl": -7158,
-      "unrealized_pnl_pct": -7.23
+      "value": 94968,
+      "unrealized_pnl": -4070,
+      "unrealized_pnl_pct": -4.11
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 97327,
-      "unrealized_pnl": 2383,
-      "unrealized_pnl_pct": 2.51
+      "value": 95030,
+      "unrealized_pnl": 86,
+      "unrealized_pnl_pct": 0.09
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 91920,
-      "unrealized_pnl": -3000,
-      "unrealized_pnl_pct": -3.16
+      "value": 92640,
+      "unrealized_pnl": -2280,
+      "unrealized_pnl_pct": -2.4
     }
   ],
   "plan_for_5_22": {
@@ -10002,9 +10002,130 @@
       "pnl": 0,
       "session": "day",
       "reason": "跨日取消（下單日 2026-12-12，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:28",
+      "action": "ORDER_PLACE",
+      "code": "1437",
+      "name": "勤益控",
+      "price": 29.85,
+      "shares": 3181,
+      "amount": 94953,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 29.85（現價 30.15 的 99%）｜KD金叉(K64.5/D49.3)，RSI=54.8健康，MACD多頭，MA20上揚(29.33→29.42)"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:28",
+      "action": "ORDER_PLACE",
+      "code": "2855",
+      "name": "統一證",
+      "price": 47.87,
+      "shares": 1983,
+      "amount": 94926,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 47.87（現價 48.35 的 99%）｜KD金叉(K62.1/D54.7)，RSI=50.2健康，MACD多頭，MA20上揚(46.94→47.24)"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:28",
+      "action": "ORDER_PLACE",
+      "code": "3702",
+      "name": "大聯大",
+      "price": 84.35,
+      "shares": 1126,
+      "amount": 94978,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 84.35（現價 85.20 的 99%）｜KD金叉(K65.2/D57.8)，RSI=52.5健康，MACD多頭，MA20上揚(79.33→79.78)"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:28",
+      "action": "ORDER_PLACE",
+      "code": "3036",
+      "name": "文曄",
+      "price": 192.06,
+      "shares": 494,
+      "amount": 94878,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 192.06（現價 194.00 的 99%）｜KD金叉(K70.4/D53.6)，RSI=62.0健康，MACD多頭，MA20上揚(169.1→169.93)"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:28",
+      "action": "ORDER_PLACE",
+      "code": "2069",
+      "name": "運錩",
+      "price": 23.17,
+      "shares": 4100,
+      "amount": 94997,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 23.17（現價 23.40 的 99%）｜KD金叉(K60.8/D58.6)，RSI=50.2健康，MACD多頭，MA20上揚(22.75→22.8)"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "code": "1437",
+      "name": "勤益控",
+      "ticker": "1437.TW",
+      "limit_price": 29.85,
+      "shares": 3181,
+      "placed_date": "2026-12-18",
+      "placed_time": "14:28",
+      "placed_ts": 1797575334,
+      "reserved_cash": 94953
+    },
+    {
+      "code": "2855",
+      "name": "統一證",
+      "ticker": "2855.TW",
+      "limit_price": 47.87,
+      "shares": 1983,
+      "placed_date": "2026-12-18",
+      "placed_time": "14:28",
+      "placed_ts": 1797575334,
+      "reserved_cash": 94926
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "ticker": "3702.TW",
+      "limit_price": 84.35,
+      "shares": 1126,
+      "placed_date": "2026-12-18",
+      "placed_time": "14:28",
+      "placed_ts": 1797575334,
+      "reserved_cash": 94978
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "ticker": "3036.TW",
+      "limit_price": 192.06,
+      "shares": 494,
+      "placed_date": "2026-12-18",
+      "placed_time": "14:28",
+      "placed_ts": 1797575334,
+      "reserved_cash": 94878
+    },
+    {
+      "code": "2069",
+      "name": "運錩",
+      "ticker": "2069.TW",
+      "limit_price": 23.17,
+      "shares": 4100,
+      "placed_date": "2026-12-18",
+      "placed_time": "14:28",
+      "placed_ts": 1797575334,
+      "reserved_cash": 94997
+    }
+  ],
   "sl_cooldown": {
     "8463": {
       "sl_dates": [
