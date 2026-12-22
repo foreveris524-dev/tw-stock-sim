@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 15:27",
+  "last_updated": "2026-12-22 22:51",
   "instrument": "小台指期貨 (MTX)",
   "point_value": 50,
   "initial_margin": 200000,
@@ -21744,14 +21744,46 @@
       "entry_price": 38590,
       "pnl": 0,
       "reason": "掛限價單 LONG @ 38590（現價38667）｜KD金叉(K68.7/D50.7)，RSI=46.4健康，MACD多頭"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:51",
+      "session": "night",
+      "action": "ORDER_CANCEL",
+      "direction": "LONG",
+      "current_price": 38667,
+      "rsi": 46.4,
+      "k": 68.7,
+      "d": 50.7,
+      "macd_hist": 234.143,
+      "contracts": 1,
+      "entry_price": 38590,
+      "pnl": 0,
+      "reason": "限價單逾時取消（443分未成交）"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:51",
+      "session": "night",
+      "current_price": 38667,
+      "rsi": 46.4,
+      "k": 68.7,
+      "d": 50.7,
+      "macd_hist": 234.143,
+      "action": "ORDER_PLACE",
+      "direction": "LONG",
+      "contracts": 1,
+      "entry_price": 38590,
+      "pnl": 0,
+      "reason": "掛限價單 LONG @ 38590（現價38667）｜KD金叉(K68.7/D50.7)，RSI=46.4健康，MACD多頭"
     }
   ],
   "pending_orders": [
     {
       "direction": "LONG",
       "limit_price": 38590,
-      "placed_ts": 1797924455,
-      "placed_time": "15:27"
+      "placed_ts": 1797951074,
+      "placed_time": "22:51"
     }
   ]
 }
