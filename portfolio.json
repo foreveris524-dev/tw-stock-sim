@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22 15:29",
+  "last_updated": "2026-12-23 15:09",
   "initial_capital": 1000000,
-  "cash": 56,
-  "total_value": 955634,
+  "cash": 2,
+  "total_value": 955902,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 101586,
-      "unrealized_pnl": 2548,
-      "unrealized_pnl_pct": 2.57
+      "value": 102358,
+      "unrealized_pnl": 3320,
+      "unrealized_pnl_pct": 3.35
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 95174,
-      "unrealized_pnl": 230,
-      "unrealized_pnl_pct": 0.24
+      "value": 95030,
+      "unrealized_pnl": 86,
+      "unrealized_pnl_pct": 0.09
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 94080,
-      "unrealized_pnl": -840,
-      "unrealized_pnl_pct": -0.88
+      "value": 93720,
+      "unrealized_pnl": -1200,
+      "unrealized_pnl_pct": -1.26
     }
   ],
   "plan_for_5_22": {
@@ -10405,6 +10405,188 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 62.27（現價 62.90 的 99%）｜KD金叉(K72.7/D56.7)，RSI=50.7健康，MACD多頭，MA20上揚(59.66→60.16)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "3708",
+      "name": "上緯投控",
+      "price": 93.65,
+      "shares": 1014,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "3356",
+      "name": "奇偶",
+      "price": 60.69,
+      "shares": 1564,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "2072",
+      "name": "世紀能源",
+      "price": 78.9,
+      "shares": 1203,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "1810",
+      "name": "和成",
+      "price": 18.22,
+      "shares": 5214,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "2855",
+      "name": "統一證",
+      "price": 47.42,
+      "shares": 2003,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "3702",
+      "name": "大聯大",
+      "price": 84.84,
+      "shares": 1119,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_CANCEL",
+      "code": "3528",
+      "name": "安馳",
+      "price": 62.27,
+      "shares": 1526,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-22，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "3708",
+      "name": "上緯投控",
+      "price": 91.38,
+      "shares": 1039,
+      "amount": 94944,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 91.38（現價 92.30 的 99%）｜KD金叉(K72.5/D68.3)，RSI=54.8健康，MACD多頭，MA20上揚(84.17→88.36)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "2442",
+      "name": "新美齊",
+      "price": 10.99,
+      "shares": 8641,
+      "amount": 94965,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 10.99（現價 11.10 的 99%）｜KD金叉(K43.2/D39.6)，RSI=45.1健康，MACD多頭，MA20上揚(11.12→11.18)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "3356",
+      "name": "奇偶",
+      "price": 59.6,
+      "shares": 1593,
+      "amount": 94943,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 59.60（現價 60.20 的 99%）｜KD金叉(K68.7/D56.7)，RSI=49.7健康，MACD多頭，MA20上揚(58.18→59.11)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "2072",
+      "name": "世紀能源",
+      "price": 80.88,
+      "shares": 1174,
+      "amount": 94953,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 80.88（現價 81.70 的 99%）｜KD金叉(K74.3/D63.9)，RSI=49.3健康，MACD多頭，MA20上揚(74.94→76.47)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "1810",
+      "name": "和成",
+      "price": 17.62,
+      "shares": 5391,
+      "amount": 94989,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 17.62（現價 17.80 的 99%）｜KD金叉(K51.8/D48.6)，RSI=43.7健康，MACD多頭，MA20上揚(17.89→18.03)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "6005",
+      "name": "群益證",
+      "price": 23.31,
+      "shares": 4075,
+      "amount": 94988,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 23.31（現價 23.55 的 99%）｜KD金叉(K66.9/D56.2)，RSI=42.1健康，MACD多頭，MA20上揚(23.89→23.95)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "action": "ORDER_PLACE",
+      "code": "2855",
+      "name": "統一證",
+      "price": 46.78,
+      "shares": 2031,
+      "amount": 95010,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 46.78（現價 47.25 的 99%）｜KD金叉(K65.0/D63.5)，RSI=45.8健康，MACD多頭，MA20上揚(46.79→47.74)"
     }
   ],
   "pending_orders": [
@@ -10412,78 +10594,78 @@
       "code": "3708",
       "name": "上緯投控",
       "ticker": "3708.TW",
-      "limit_price": 93.65,
-      "shares": 1014,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94961
+      "limit_price": 91.38,
+      "shares": 1039,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94944
+    },
+    {
+      "code": "2442",
+      "name": "新美齊",
+      "ticker": "2442.TW",
+      "limit_price": 10.99,
+      "shares": 8641,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94965
     },
     {
       "code": "3356",
       "name": "奇偶",
       "ticker": "3356.TW",
-      "limit_price": 60.69,
-      "shares": 1564,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94919
+      "limit_price": 59.6,
+      "shares": 1593,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94943
     },
     {
       "code": "2072",
       "name": "世紀能源",
       "ticker": "2072.TW",
-      "limit_price": 78.9,
-      "shares": 1203,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94917
+      "limit_price": 80.88,
+      "shares": 1174,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94953
     },
     {
       "code": "1810",
       "name": "和成",
       "ticker": "1810.TW",
-      "limit_price": 18.22,
-      "shares": 5214,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94999
+      "limit_price": 17.62,
+      "shares": 5391,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94989
+    },
+    {
+      "code": "6005",
+      "name": "群益證",
+      "ticker": "6005.TW",
+      "limit_price": 23.31,
+      "shares": 4075,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 94988
     },
     {
       "code": "2855",
       "name": "統一證",
       "ticker": "2855.TW",
-      "limit_price": 47.42,
-      "shares": 2003,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94982
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "ticker": "3702.TW",
-      "limit_price": 84.84,
-      "shares": 1119,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 94936
-    },
-    {
-      "code": "3528",
-      "name": "安馳",
-      "ticker": "3528.TW",
-      "limit_price": 62.27,
-      "shares": 1526,
-      "placed_date": "2026-12-22",
-      "placed_time": "15:29",
-      "placed_ts": 1797924571,
-      "reserved_cash": 95024
+      "limit_price": 46.78,
+      "shares": 2031,
+      "placed_date": "2026-12-23",
+      "placed_time": "15:09",
+      "placed_ts": 1798009789,
+      "reserved_cash": 95010
     }
   ],
   "sl_cooldown": {
