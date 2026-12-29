@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28 15:59",
+  "last_updated": "2026-12-29 16:14",
   "initial_capital": 1000000,
-  "cash": 3,
-  "total_value": 960105,
+  "cash": 285021,
+  "total_value": 961276,
   "holdings": [
     {
       "code": "2535",
@@ -15,9 +15,9 @@
       "cost": 99038,
       "take_profit": 94.28,
       "stop_loss": 87.1,
-      "value": 103351,
-      "unrealized_pnl": 4313,
-      "unrealized_pnl_pct": 4.35
+      "value": 105336,
+      "unrealized_pnl": 6298,
+      "unrealized_pnl_pct": 6.36
     },
     {
       "code": "6807",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 97040,
-      "unrealized_pnl": 2096,
-      "unrealized_pnl_pct": 2.21
+      "value": 96466,
+      "unrealized_pnl": 1522,
+      "unrealized_pnl_pct": 1.6
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 94920,
-      "unrealized_pnl": 0,
-      "unrealized_pnl_pct": 0.0
+      "value": 94680,
+      "unrealized_pnl": -240,
+      "unrealized_pnl_pct": -0.25
     }
   ],
   "plan_for_5_22": {
@@ -11133,6 +11133,149 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 11.04（現價 11.15 的 99%）｜KD金叉(K47.7/D43.8)，RSI=46.1健康，MACD多頭，MA20上揚(11.14→11.17)"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "3708",
+      "name": "上緯控股",
+      "price": 93.06,
+      "shares": 1020,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "5515",
+      "name": "建國",
+      "price": 41.88,
+      "shares": 2267,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "4736",
+      "name": "泰博",
+      "price": 118.8,
+      "shares": 799,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "1618",
+      "name": "合機",
+      "price": 30.1,
+      "shares": 3156,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "2546",
+      "name": "根基",
+      "price": 89.89,
+      "shares": 1056,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "3209",
+      "name": "全科",
+      "price": 44.15,
+      "shares": 2152,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_CANCEL",
+      "code": "2442",
+      "name": "新美齊",
+      "price": 11.04,
+      "shares": 8612,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-28，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_PLACE",
+      "code": "3708",
+      "name": "上緯控股",
+      "price": 92.86,
+      "shares": 1022,
+      "amount": 94903,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 92.86（現價 93.80 的 99%）｜KD金叉(K74.5/D72.5)，RSI=56.5健康，MACD多頭，MA20上揚(86.92→89.56)"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_PLACE",
+      "code": "4736",
+      "name": "泰博",
+      "price": 119.79,
+      "shares": 792,
+      "amount": 94874,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 119.79（現價 121.00 的 99%）｜KD金叉(K65.0/D62.1)，RSI=50.9健康，MACD多頭，MA20上揚(118.75→119.15)"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_PLACE",
+      "code": "2536",
+      "name": "宏普",
+      "price": 17.72,
+      "shares": 5361,
+      "amount": 94997,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 17.72（現價 17.90 的 99%）｜KD金叉(K60.9/D55.6)，RSI=56.9健康，MACD多頭，MA20上揚(17.11→17.39)"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:14",
+      "action": "ORDER_PLACE",
+      "code": "3356",
+      "name": "奇偶",
+      "price": 59.3,
+      "shares": 1602,
+      "amount": 94999,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 59.30（現價 59.90 的 99%）｜KD金叉(K67.4/D64.6)，RSI=49.2健康，MACD多頭，MA20上揚(58.81→59.6)"
     }
   ],
   "pending_orders": [
@@ -11140,78 +11283,45 @@
       "code": "3708",
       "name": "上緯控股",
       "ticker": "3708.TW",
-      "limit_price": 93.06,
-      "shares": 1020,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 94921
-    },
-    {
-      "code": "5515",
-      "name": "建國",
-      "ticker": "5515.TW",
-      "limit_price": 41.88,
-      "shares": 2267,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 94942
+      "limit_price": 92.86,
+      "shares": 1022,
+      "placed_date": "2026-12-29",
+      "placed_time": "16:14",
+      "placed_ts": 1798532056,
+      "reserved_cash": 94903
     },
     {
       "code": "4736",
       "name": "泰博",
       "ticker": "4736.TW",
-      "limit_price": 118.8,
-      "shares": 799,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 94921
+      "limit_price": 119.79,
+      "shares": 792,
+      "placed_date": "2026-12-29",
+      "placed_time": "16:14",
+      "placed_ts": 1798532056,
+      "reserved_cash": 94874
     },
     {
-      "code": "1618",
-      "name": "合機",
-      "ticker": "1618.TW",
-      "limit_price": 30.1,
-      "shares": 3156,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 94996
+      "code": "2536",
+      "name": "宏普",
+      "ticker": "2536.TW",
+      "limit_price": 17.72,
+      "shares": 5361,
+      "placed_date": "2026-12-29",
+      "placed_time": "16:14",
+      "placed_ts": 1798532056,
+      "reserved_cash": 94997
     },
     {
-      "code": "2546",
-      "name": "根基",
-      "ticker": "2546.TW",
-      "limit_price": 89.89,
-      "shares": 1056,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 94924
-    },
-    {
-      "code": "3209",
-      "name": "全科",
-      "ticker": "3209.TW",
-      "limit_price": 44.15,
-      "shares": 2152,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 95011
-    },
-    {
-      "code": "2442",
-      "name": "新美齊",
-      "ticker": "2442.TW",
-      "limit_price": 11.04,
-      "shares": 8612,
-      "placed_date": "2026-12-28",
-      "placed_time": "15:59",
-      "placed_ts": 1798444758,
-      "reserved_cash": 95076
+      "code": "3356",
+      "name": "奇偶",
+      "ticker": "3356.TW",
+      "limit_price": 59.3,
+      "shares": 1602,
+      "placed_date": "2026-12-29",
+      "placed_time": "16:14",
+      "placed_ts": 1798532056,
+      "reserved_cash": 94999
     }
   ],
   "sl_cooldown": {
