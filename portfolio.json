@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 16:14",
+  "last_updated": "2026-12-30 15:50",
   "initial_capital": 1000000,
-  "cash": 285021,
-  "total_value": 961276,
+  "cash": 379933,
+  "total_value": 961250,
   "holdings": [
     {
       "code": "2535",
@@ -30,9 +30,9 @@
       "cost": 94944,
       "take_profit": 34.72,
       "stop_loss": 32.08,
-      "value": 96466,
-      "unrealized_pnl": 1522,
-      "unrealized_pnl_pct": 1.6
+      "value": 97040,
+      "unrealized_pnl": 2096,
+      "unrealized_pnl_pct": 2.21
     },
     {
       "code": "8112",
@@ -45,9 +45,9 @@
       "cost": 94920,
       "take_profit": 83.05,
       "stop_loss": 76.73,
-      "value": 94680,
-      "unrealized_pnl": -240,
-      "unrealized_pnl_pct": -0.25
+      "value": 94080,
+      "unrealized_pnl": -840,
+      "unrealized_pnl_pct": -0.88
     }
   ],
   "plan_for_5_22": {
@@ -11276,6 +11276,97 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 59.30（現價 59.90 的 99%）｜KD金叉(K67.4/D64.6)，RSI=49.2健康，MACD多頭，MA20上揚(58.81→59.6)"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_CANCEL",
+      "code": "3708",
+      "name": "上緯控股",
+      "price": 92.86,
+      "shares": 1022,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-29，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_CANCEL",
+      "code": "4736",
+      "name": "泰博",
+      "price": 119.79,
+      "shares": 792,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-29，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_CANCEL",
+      "code": "2536",
+      "name": "宏普",
+      "price": 17.72,
+      "shares": 5361,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-29，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_CANCEL",
+      "code": "3356",
+      "name": "奇偶",
+      "price": 59.3,
+      "shares": 1602,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-29，限價單僅當日有效）"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_PLACE",
+      "code": "3708",
+      "name": "上緯控股",
+      "price": 95.83,
+      "shares": 991,
+      "amount": 94968,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 95.83（現價 96.80 的 99%）｜KD金叉(K79.4/D74.8)，RSI=60.4健康，MACD多頭，MA20上揚(87.56→89.88)"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_PLACE",
+      "code": "5515",
+      "name": "建國",
+      "price": 41.93,
+      "shares": 2264,
+      "amount": 94930,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 41.93（現價 42.35 的 99%）｜KD金叉(K64.4/D58.5)，RSI=45.5健康，MACD多頭，MA20上揚(42.17→42.19)"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:50",
+      "action": "ORDER_PLACE",
+      "code": "2536",
+      "name": "宏普",
+      "price": 17.82,
+      "shares": 5329,
+      "amount": 94963,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 17.82（現價 18.00 的 99%）｜KD金叉(K61.1/D57.4)，RSI=58.3健康，MACD多頭，MA20上揚(17.14→17.46)"
     }
   ],
   "pending_orders": [
@@ -11283,45 +11374,34 @@
       "code": "3708",
       "name": "上緯控股",
       "ticker": "3708.TW",
-      "limit_price": 92.86,
-      "shares": 1022,
-      "placed_date": "2026-12-29",
-      "placed_time": "16:14",
-      "placed_ts": 1798532056,
-      "reserved_cash": 94903
+      "limit_price": 95.83,
+      "shares": 991,
+      "placed_date": "2026-12-30",
+      "placed_time": "15:50",
+      "placed_ts": 1798617022,
+      "reserved_cash": 94968
     },
     {
-      "code": "4736",
-      "name": "泰博",
-      "ticker": "4736.TW",
-      "limit_price": 119.79,
-      "shares": 792,
-      "placed_date": "2026-12-29",
-      "placed_time": "16:14",
-      "placed_ts": 1798532056,
-      "reserved_cash": 94874
+      "code": "5515",
+      "name": "建國",
+      "ticker": "5515.TW",
+      "limit_price": 41.93,
+      "shares": 2264,
+      "placed_date": "2026-12-30",
+      "placed_time": "15:50",
+      "placed_ts": 1798617022,
+      "reserved_cash": 94930
     },
     {
       "code": "2536",
       "name": "宏普",
       "ticker": "2536.TW",
-      "limit_price": 17.72,
-      "shares": 5361,
-      "placed_date": "2026-12-29",
-      "placed_time": "16:14",
-      "placed_ts": 1798532056,
-      "reserved_cash": 94997
-    },
-    {
-      "code": "3356",
-      "name": "奇偶",
-      "ticker": "3356.TW",
-      "limit_price": 59.3,
-      "shares": 1602,
-      "placed_date": "2026-12-29",
-      "placed_time": "16:14",
-      "placed_ts": 1798532056,
-      "reserved_cash": 94999
+      "limit_price": 17.82,
+      "shares": 5329,
+      "placed_date": "2026-12-30",
+      "placed_time": "15:50",
+      "placed_ts": 1798617022,
+      "reserved_cash": 94963
     }
   ],
   "sl_cooldown": {
