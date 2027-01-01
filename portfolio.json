@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 15:54",
+  "last_updated": "2027-01-01 16:07",
   "initial_capital": 1000000,
   "cash": 379947,
   "total_value": 959749,
@@ -11445,6 +11445,84 @@
       "pnl": 0,
       "session": "day",
       "reason": "掛限價單 17.97（現價 18.15 的 99%）｜KD金叉(K65.1/D60.0)，RSI=60.3健康，MACD多頭，MA20上揚(17.2→17.54)"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_CANCEL",
+      "code": "4736",
+      "name": "泰博",
+      "price": 126.72,
+      "shares": 749,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-31，限價單僅當日有效）"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_CANCEL",
+      "code": "2852",
+      "name": "第一保",
+      "price": 27.67,
+      "shares": 3432,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-31，限價單僅當日有效）"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_CANCEL",
+      "code": "2536",
+      "name": "宏普",
+      "price": 17.97,
+      "shares": 5285,
+      "amount": 0,
+      "pnl": 0,
+      "session": "day",
+      "reason": "跨日取消（下單日 2026-12-31，限價單僅當日有效）"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_PLACE",
+      "code": "4736",
+      "name": "泰博",
+      "price": 126.72,
+      "shares": 749,
+      "amount": 94913,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 126.72（現價 128.00 的 99%）｜KD金叉(K72.6/D64.9)，RSI=64.4健康，MACD多頭，MA20上揚(118.97→119.7)"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_PLACE",
+      "code": "2852",
+      "name": "第一保",
+      "price": 27.67,
+      "shares": 3432,
+      "amount": 94963,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 27.67（現價 27.95 的 99%）｜KD金叉(K79.9/D77.0)，RSI=51.4健康，MACD多頭，MA20上揚(27.77→27.78)"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:07",
+      "action": "ORDER_PLACE",
+      "code": "2536",
+      "name": "宏普",
+      "price": 17.97,
+      "shares": 5285,
+      "amount": 94971,
+      "pnl": 0,
+      "session": "day",
+      "reason": "掛限價單 17.97（現價 18.15 的 99%）｜KD金叉(K65.1/D60.0)，RSI=60.3健康，MACD多頭，MA20上揚(17.2→17.54)"
     }
   ],
   "pending_orders": [
@@ -11454,9 +11532,9 @@
       "ticker": "4736.TW",
       "limit_price": 126.72,
       "shares": 749,
-      "placed_date": "2026-12-31",
-      "placed_time": "15:54",
-      "placed_ts": 1798703655,
+      "placed_date": "2027-01-01",
+      "placed_time": "16:07",
+      "placed_ts": 1798790834,
       "reserved_cash": 94913
     },
     {
@@ -11465,9 +11543,9 @@
       "ticker": "2852.TW",
       "limit_price": 27.67,
       "shares": 3432,
-      "placed_date": "2026-12-31",
-      "placed_time": "15:54",
-      "placed_ts": 1798703655,
+      "placed_date": "2027-01-01",
+      "placed_time": "16:07",
+      "placed_ts": 1798790834,
       "reserved_cash": 94963
     },
     {
@@ -11476,9 +11554,9 @@
       "ticker": "2536.TW",
       "limit_price": 17.97,
       "shares": 5285,
-      "placed_date": "2026-12-31",
-      "placed_time": "15:54",
-      "placed_ts": 1798703655,
+      "placed_date": "2027-01-01",
+      "placed_time": "16:07",
+      "placed_ts": 1798790834,
       "reserved_cash": 94971
     }
   ],
